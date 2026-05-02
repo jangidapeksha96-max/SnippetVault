@@ -1,0 +1,288 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0b0f19;
+  color: #e5e7eb;
+}
+
+.navbar {
+  padding: 18px 32px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #1f2937;
+}
+
+.navbar h2 {
+  margin: 0;
+  color: #f472b6;
+}
+
+.navbar p {
+  margin: 0;
+  font-size: 14px;
+  color: #9ca3af;
+}
+.main-vertical {
+  max-width: 900px;
+  margin: auto;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.search {
+  padding: 12px 10px;
+  border-radius: 10px;
+  border: none;
+  background: #1f2937;
+  color: white;
+  width: 100%;
+}
+
+.form-box {
+  background: #111827;
+  padding: 20px;              
+  border-radius: 16px;
+  border: 1px solid #1f2937;
+}
+
+.form-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;                 
+}
+
+.form-box input,
+.form-box textarea,
+.form-box select {
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #1f2937;
+}
+
+.form-box button {
+  margin-top: 6px;
+  align-self: flex-start;   
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #111827;
+  padding: 18px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  border: 1px solid #1f2937;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.tag {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  color: black;
+  width: fit-content;
+}
+
+pre {
+  background: #020617;
+  padding: 12px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-size: 13px;
+  margin: 0;
+}
+
+.card-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #1f2937;
+  color: white;
+  margin: 0;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #f472b6;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #111827;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.3s;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+}
+input, textarea, select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(236, 72, 153, 0.4);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  font-weight: bold;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(8px);
+  width: 94%;
+}
+
+.logo {
+  color: #f472b6;
+  font-size: 20px;
+}
+::placeholder {
+  color: #94a3b8;
+}
+.form-group {
+  margin-bottom: 20px;
+}
+
+.snippet-card {
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 12px;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.snippet-title {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.snippet-code {
+  background: #111827;
+  padding: 10px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 13px;
+}
+
+.snippet-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn {
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  background: #374151;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+.copy:hover {
+  background: #2563eb;
+}
+
+.edit:hover {
+  background: #f59e0b;
+}
+
+.delete:hover {
+  background: #ef4444;
+}
+
+.top-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.search {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.export-btn {
+  padding: 10px 5px;
+  border: none;
+  border-radius: 8px;
+  background: #22c55e;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.export-btn:hover {
+  background: #16a34a;
+  transform: scale(1.05);
+}
+
+.import-btn {
+  padding: 5px 5px;
+  border-radius: 5px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.import-btn:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
